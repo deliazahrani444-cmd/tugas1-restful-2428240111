@@ -20,6 +20,10 @@ const vaccinationSchema = new mongoose.Schema(
 
     // REFERENCING: menunjuk ke koleksi Puskesmas
     puskesmas: { type: mongoose.Schema.Types.ObjectId, ref: "Puskesmas" },
+    alamat: {
+      jalan: { type: String, trim: true },
+      kota: { type: String, trim: true },
+    },
 
     // EMBEDDING
     efekSamping: [efekSampingSchema],

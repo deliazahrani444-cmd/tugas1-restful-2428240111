@@ -56,6 +56,21 @@ function ambilField(body) {
     tanggal: tanggal.trim(),
   };
   if (puskesmas !== undefined) hasil.puskesmas = puskesmas;
+  if (body.alamat !== undefined) {
+    hasil.alamat = {
+      jalan: body.alamat.jalan?.trim(),
+      kota: body.alamat.kota?.trim(),
+    };
+  }
+  if (Array.isArray(body.efekSamping)) {
+    hasil.efekSamping = body.efekSamping
+      .filter((item) => item && String(item.gejala || "").trim())
+      .map((item) => ({
+        gejala: String(item.gejala).trim(),
+        tingkat: ["ringan", "sedang", "berat"].includes(item.tingkat) ? item.tingkat : "ringan",
+        ...(item.tanggal ? { tanggal: item.tanggal } : {}),
+      }));
+  }
   return hasil;
 }
 

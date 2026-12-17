@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="900" viewBox="0 0 1600 900">
+  <rect width="1600" height="900" fill="#edf6f4"/>
+  <g opacity=".16" fill="none" stroke="#087c70" stroke-width="3">
+    <path d="M90 140h90v90H90z"/>
+    <path d="M135 118v134M113 185h44" stroke-linecap="round"/>
+    <path d="M1360 105h86v86h-86z"/>
+    <path d="M1403 83v130M1388 148h30" stroke-linecap="round"/>
+    <path d="M1245 610h150v116h-150z"/>
+    <path d="M1320 575v186M1280 668h80" stroke-linecap="round"/>
+  </g>
+  <g opacity=".11" fill="#087c70">
+    <circle cx="320" cy="780" r="18"/>
+    <circle cx="368" cy="780" r="18"/>
+    <circle cx="416" cy="780" r="18"/>
+    <circle cx="1460" cy="375" r="14"/>
+    <circle cx="1498" cy="375" r="14"/>
+  </g>
+  <g opacity=".12" fill="none" stroke="#075d56" stroke-width="4">
+    <path d="M520 80c48 35 48 91 0 126-48-35-48-91 0-126z"/>
+    <path d="M520 80v126"/>
+    <path d="M930 730c50 36 50 94 0 130-50-36-50-94 0-130z"/>
+    <path d="M930 730v130"/>
+  </g>
+  <g opacity=".09" fill="#087c70">
+    <path d="M0 760c190-95 340 20 510-70 150-80 278-38 398 27 135 73 251 49 692-42v225H0z"/>
+  </g>
+</svg>

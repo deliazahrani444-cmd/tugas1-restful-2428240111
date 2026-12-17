@@ -1,13 +1,14 @@
 const router = require("express").Router();
 const ctrl = require("../controllers/vaccinationController");
 const validateId = require("../middlewares/validateId");
+const { authenticate, requireAdmin } = require("../middlewares/auth");
 
-router.get("/", ctrl.getAllVaccinations);
-router.get("/:id", validateId, ctrl.getVaccinationById);
-router.post("/", ctrl.createVaccination);
-router.post("/:id/efek-samping", validateId, ctrl.addEfekSamping);
-router.put("/:id", validateId, ctrl.updateVaccination);
-router.delete("/:id", validateId, ctrl.deleteVaccination);
+router.get("/", authenticate, ctrl.getAllVaccinations);
+router.get("/:id", authenticate, validateId, ctrl.getVaccinationById);
+router.post("/", authenticate, ctrl.createVaccination);
+router.post("/:id/efek-samping", authenticate, validateId, ctrl.addEfekSamping);
+router.put("/:id", authenticate, validateId, ctrl.updateVaccination);
+router.delete("/:id", authenticate, requireAdmin, validateId, ctrl.deleteVaccination);
 
 module.exports = router;
 

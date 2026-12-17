@@ -16,6 +16,24 @@
 git clone https://github.com/deliazahrani444-cmd/tugas1-restful-2428240111.git
 cd tugas1-restful-2428240111
 npm install
+```
+
+Sebelum menjalankan server, buat file `.env` dari template:
+
+```bash
+copy .env.example .env
+```
+
+Isi `MONGO_URI` di `.env` dengan koneksi MongoDB Anda. Contoh MongoDB lokal:
+
+```env
+MONGO_URI=mongodb://127.0.0.1:27017/vaksinasi
+PORT=3000
+```
+
+Kemudian jalankan:
+
+```bash
 npm start        # atau: npm run dev (memakai nodemon)
 ```
 
