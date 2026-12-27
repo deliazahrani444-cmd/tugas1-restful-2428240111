@@ -14,6 +14,13 @@ const mongoose = require("mongoose");
 const app = express();
 
 app.use(cors());
+
+// tunggu database tersambung sebelum lanjut
+app.use(async (req, res, next) => {
+  if (await connectDB()) return next();
+  res.status(500).json({ status: "error", message: "Database tidak terhubung", data: null });
+});
+
 app.use(express.json());
 app.use(logger);
 
